@@ -97,7 +97,7 @@ export default function Footer() {
         {/* Bottom */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "12px" }}>
           <div style={{ fontSize: "13px", color: "rgba(255,255,255,0.45)", fontFamily: "var(--font-body)", fontWeight: "500" }}>
-            © 2025 PadalaChain · Powered by Morph L2 Blockchain · MIT License
+            © 2026 PadalaChain · Powered by Morph L2 Blockchain · MIT License
           </div>
           <div style={{ display: "flex", gap: "20px", fontSize: "13px", color: "rgba(255,255,255,0.45)", fontFamily: "var(--font-body)", fontWeight: "600" }}>
             <span>Secure</span><span>·</span><span>Fast</span><span>·</span><span>Affordable</span>
